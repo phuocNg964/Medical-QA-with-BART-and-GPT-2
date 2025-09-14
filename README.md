@@ -184,4 +184,4 @@ For questions or collaboration opportunities, please open an issue in this repos
 
 ---
 
-**Note**: This project demonstrates the application of transformer models in Vietnamese medical NLP and serves as a foundation for more advanced medical AI systems.
+**Note**: This project demonstrates the application of transformer models in Vietnamese medical NLP and serves as a foundation for more advanced medical AI systems."# Medical-QA" 
